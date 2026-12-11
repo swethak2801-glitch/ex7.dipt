@@ -79,6 +79,7 @@ plt.axis("off")
 plt.tight_layout()
 plt.show()
 ```
+<img width="1225" height="405" alt="image" src="https://github.com/user-attachments/assets/dcd0c3aa-98a3-4433-a940-bcf900cbf7b9" />
 
 ---
 
@@ -230,8 +231,3 @@ plt.show()
 Thus, the lane detection pipeline is successfully implemented by completing the missing code sections. The system detects and highlights lane lines effectively.
 
 ---
-
-##  Developed By
-
-* **Name:** PRIYANKA P
-* **Register No:** 212224230212
